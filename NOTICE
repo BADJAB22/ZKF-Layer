@@ -1,0 +1,21 @@
+ZKF — Distributed Zero-Knowledge Fragmentation Layer
+Copyright 2026 Bader Jamal Jabarin — Kadropic Labs
+
+PATENT NOTICE
+-------------
+This software implements patent-pending technology developed at Kadropic Labs.
+The following innovations are the subject of pending patent applications:
+
+  - Distributed zero-knowledge verification via ADMM consensus without a central prover
+  - ZKF-BIND: identity-bound, replay-proof cryptographic commitments
+  - ZKF-RANGE v2: Bulletproofs inner-product argument for distributed AI fragment attestation
+  - ZKF-ADNOISE: sensitivity-adaptive differential privacy in ZK proof fragments
+  - ZKF-ASYNC: Byzantine-fault-tolerant quorum in distributed ZK verification
+  - ZKF-EVOLVE: Merkle-tree circuit commitments for verifiable dynamic mutation
+  - SW-MNR: sliding-window Merkle nonce registry with zero false-positive replay resistance
+
+Use of this software under the Apache 2.0 license does not grant any rights
+to the underlying patented methods beyond what is expressly stated in the license.
+
+For licensing inquiries: bader@kadropiclabs.com
+Website: https://kadropiclabs.com

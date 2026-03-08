@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "zkf"
+version = "0.1.0"
+description = "Distributed Zero-Knowledge Fragmentation — Byzantine-resilient ZK verification for distributed AI without a central prover"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Bader Jamal Jabarin", email = "bader@kadropiclabs.com" }
+]
+keywords = [
+    "zero-knowledge",
+    "distributed-ai",
+    "privacy",
+    "federated-learning",
+    "byzantine-fault-tolerance",
+    "bulletproofs",
+    "differential-privacy",
+    "ADMM",
+    "zkp",
+    "cryptography",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = []   # zero mandatory dependencies — pure Python stdlib only
+
+[project.optional-dependencies]
+numpy = ["numpy>=1.24"]
+dev = [
+    "pytest>=7",
+    "pytest-benchmark",
+    "black",
+    "ruff",
+    "mypy",
+]
+
+[project.urls]
+Homepage    = "https://kadropiclabs.com"
+Repository  = "https://github.com/kadropic/zkf"
+Issues      = "https://github.com/kadropic/zkf/issues"
+Paper       = "https://kadropiclabs.com/zkf/paper"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["zkf*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
